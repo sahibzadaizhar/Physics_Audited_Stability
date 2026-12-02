@@ -1,4 +1,4 @@
-# Project 4: Physics-Audited Stability & Property Modeling on JARVIS-3D (`dft_3d`)
+# Physics-Audited Stability & Property Modeling on JARVIS-3D (`dft_3d`)
 
 ## Overview
 
